@@ -1,0 +1,11 @@
+# notion-gcal-sync-for-distribution
+
+Bidirectional sync system between Notion and Google Calendar, deployed on Google Cloud Run.
+
+## Key Files
+- `src/index.ts` — Express server, routing by service type
+- `src/handlers/notionWebhook.ts` — Notion → Google Calendar sync
+- `src/handlers/googlePush.ts` — Google Calendar → Notion sync
+- `src/handlers/renewWatch.ts` — Calendar events.watch renewal
+- `src/repositories/` — Firestore data access layer
+- `AGENTS.md` — Detailed architecture and design decisions for AI assistants

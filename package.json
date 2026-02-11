@@ -1,0 +1,31 @@
+{
+  "name": "notion-gcal-sync-for-distribution",
+  "version": "1.0.0",
+  "description": "Bidirectional sync between Notion databases and Google Calendar, deployed on Cloud Run",
+  "license": "MIT",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "lint": "eslint src --ext .ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@google-cloud/firestore": "^7.3.0",
+    "@google-cloud/secret-manager": "^5.0.1",
+    "@notionhq/client": "^2.2.15",
+    "express": "^4.18.2",
+    "googleapis": "^130.0.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.11.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": "20"
+  }
+}
+
